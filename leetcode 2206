@@ -1,0 +1,17 @@
+
+def pairs(nums):
+    # nums = [ 3,2,3,2,2,2]
+    d = {}
+    for i in nums:
+        if i not in d:
+            d[i] = 1
+        else:
+            d[i]+=1
+    count = 0
+    for j in d.values():
+        if j%2!=0:
+            return False
+    return True
+
+
+print(pairs([ 3,2,3,2,2,2])
